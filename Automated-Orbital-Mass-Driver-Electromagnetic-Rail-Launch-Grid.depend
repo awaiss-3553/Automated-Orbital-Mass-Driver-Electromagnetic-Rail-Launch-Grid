@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1797176002 source:c:\users\user\downloads\automated-orbital-mass-driver-electromagnetic-rail-launch-grid\main.cpp
+	<iostream>
+	<string>
+	<iomanip>
+	<exception>
+
